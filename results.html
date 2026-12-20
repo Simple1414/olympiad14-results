@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+
+<html lang="tg">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<meta content="Рӯйхати пурраи натиҷаҳои ҷамъбастии олимпиадаи умумидонишгоҳӣ аз фанни математикаи олӣ, соли таҳсили 2026–2027." name="description"/>
+<title>Натиҷаҳои расмии олимпиада · ДДБ ба номи Носири Хусрав</title>
+<style>:root {
+  color-scheme: light;
+  --navy: #10283f;
+  --navy-2: #193b57;
+  --gold: #b9914b;
+  --gold-pale: #f8f0dc;
+  --ink: #1a3044;
+  --muted: #607386;
+  --line: #dce4e9;
+  --paper: #f3f5f6;
+  font-family: "Segoe UI", "Aptos", "Tahoma", sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+  font-size: 16px;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-width: 320px;
+  background:
+    radial-gradient(circle at 9% 4%, #e8edf1 0, transparent 25rem),
+    linear-gradient(135deg, #f7f8f8, #eef2f4 56%, #f7f7f4);
+}
+main { max-width: 1440px; margin: auto; padding: 34px clamp(16px, 3.3vw, 48px) 28px; }
+.institution {
+  display: grid;
+  grid-template-columns: 112px minmax(0, 1fr) 112px;
+  align-items: center;
+  gap: 26px;
+  padding: 26px 34px;
+  background: rgba(255,255,255,.96);
+  border: 1px solid #d8e0e5;
+  border-radius: 20px;
+  box-shadow: 0 14px 38px #10283f0b;
+  position: relative;
+  overflow: hidden;
+}
+.institution::before, .institution::after { content: ""; position: absolute; height: 3px; background: linear-gradient(90deg, transparent, var(--gold), transparent); left: 12%; right: 12%; }
+.institution::before { top: 0; }
+.institution::after { bottom: 0; opacity: .5; }
+.institution img { width: 100px; height: 100px; justify-self: center; object-fit: contain; border-radius: 50%; background: #fff; padding: 3px; border: 1px solid #e4e8eb; }
+.institution__text { text-align: center; min-width: 0; }
+.institution__text p { margin: 0; }
+.institution__ministry { color: #5c6e7d; font-size: .75rem; font-weight: 800; letter-spacing: .11em; }
+.institution__text h1 { margin: 9px 0 7px; color: var(--navy); font: 700 clamp(1rem, 1.65vw, 1.38rem)/1.36 "Palatino Linotype", "Book Antiqua", Georgia, serif; letter-spacing: .015em; }
+.institution__faculty { color: #896b36; font-size: .86rem; font-weight: 850; letter-spacing: .18em; }
+.hero {
+  margin-top: 22px;
+  padding: clamp(32px, 4.5vw, 58px) 24px 38px;
+  text-align: center;
+  color: #fff;
+  border: 1px solid #38536a;
+  border-radius: 22px;
+  background:
+    radial-gradient(ellipse at 50% -18%, #47627a 0, transparent 55%),
+    linear-gradient(128deg, #0d2338, #173952 58%, #10283f);
+  box-shadow: 0 20px 45px #10283f20;
+  position: relative;
+  overflow: hidden;
+}
+.hero::before, .hero::after { content: ""; position: absolute; width: 270px; height: 270px; border: 1px solid #d6bd8230; border-radius: 50%; pointer-events: none; }
+.hero::before { top: -190px; left: -100px; }
+.hero::after { right: -110px; bottom: -220px; }
+.hero__year { display: inline-flex; align-items: center; gap: 10px; margin-bottom: 18px; padding: 7px 17px; border: 1px solid #d5bd846b; border-radius: 999px; color: #f0dba9; font-size: .72rem; font-weight: 800; letter-spacing: .17em; }
+.hero__year::before, .hero__year::after { content: ""; width: 5px; height: 5px; border-radius: 50%; background: var(--gold); }
+.hero p { margin: 0; color: #e2c78b; font-size: clamp(.88rem, 1.6vw, 1.05rem); font-weight: 800; letter-spacing: .16em; }
+.hero h2 { margin: 12px 0 0; color: #fff; font: 600 clamp(1.55rem, 3.7vw, 2.7rem)/1.25 "Palatino Linotype", "Book Antiqua", Georgia, serif; letter-spacing: .035em; }
+.hero h3 { margin: 8px 0 0; color: #d8e0e7; font: 400 clamp(.95rem, 1.6vw, 1.1rem)/1.5 "Segoe UI", Tahoma, sans-serif; }
+.gold-rule { display: block; width: 86px; height: 3px; border-radius: 4px; background: linear-gradient(90deg, transparent, #e3c783, transparent); margin: 24px auto 19px; }
+.hero__results-title { color: #fff; font: 700 .83rem/1.5 "Segoe UI", Tahoma, sans-serif; letter-spacing: .24em; }
+.public-summary { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; margin: 19px 0; }
+.public-summary__item { min-height: 112px; display: grid; align-content: center; justify-items: center; gap: 3px; padding: 15px 10px; background: #fff; border: 1px solid var(--line); border-radius: 15px; box-shadow: 0 6px 18px #10283f08; }
+.public-summary__item span { color: #617486; font-size: .68rem; font-weight: 850; letter-spacing: .1em; text-align: center; }
+.public-summary__item strong { color: var(--navy); font: 700 2rem/1.15 "Palatino Linotype", Georgia, serif; font-variant-numeric: tabular-nums; }
+.public-summary__item small { color: #718292; font-size: .75rem; }
+.public-summary__item--gold { background: linear-gradient(145deg, #fffdf7, #fbf4df); border-color: #e8d8ad; }
+.public-summary__item--gold strong { color: #8a6829; }
+.public-summary__item--silver { background: linear-gradient(145deg, #fff, #f0f3f6); border-color: #d7dfe5; }
+.public-summary__item--bronze { background: linear-gradient(145deg, #fffaf6, #f7ece4); border-color: #e9d1bd; }
+.results { margin-top: 18px; padding: 20px; background: #fff; border: 1px solid var(--line); border-radius: 20px; box-shadow: 0 12px 32px #10283f0b; }
+.results__heading { display: flex; align-items: center; justify-content: space-between; gap: 18px; padding: 4px 4px 18px; }
+.results__heading span:first-child { display: block; color: #98783f; font-size: .69rem; font-weight: 850; letter-spacing: .17em; }
+.results__heading h2 { margin: 5px 0 0; color: var(--navy); font: 600 1.45rem/1.3 "Palatino Linotype", "Book Antiqua", Georgia, serif; }
+.results__seal { display: grid; place-items: center; width: 54px; height: 54px; border: 1px double #c3a76d; border-radius: 50%; color: #886a37; background: #fcf8ed; font: 800 .68rem Georgia, serif; flex: none; }
+.table-wrap { overflow: auto; border: 1px solid #e1e7eb; border-radius: 13px; }
+.table-wrap:focus-visible { outline: 3px solid #b28b48; outline-offset: 3px; }
+table { width: 100%; border-collapse: collapse; text-align: left; font-size: .93rem; }
+th, td { padding: 15px 15px; border-bottom: 1px solid #e8edf0; vertical-align: middle; }
+thead th { background: #edf2f5; color: #526679; font-size: .68rem; font-weight: 850; letter-spacing: .09em; white-space: normal; }
+tbody th { min-width: 230px; color: #20384d; font-size: .92rem; font-weight: 700; }
+tbody tr:last-child > * { border-bottom: 0; }
+tbody tr:hover { background: #f8fafb; }
+.row-first { background: linear-gradient(90deg, #fffaf0, #fff); }
+.row-second { background: linear-gradient(90deg, #f8fafc, #fff); }
+.row-third { background: linear-gradient(90deg, #fff9f5, #fff); }
+.score { color: #183951; font-size: 1.05rem; font-weight: 800; font-variant-numeric: tabular-nums; }
+.award { display: inline-grid; grid-template-columns: auto auto; align-items: center; gap: 7px; min-height: 39px; padding: 5px 11px; border: 1px solid; border-radius: 10px; font-weight: 800; }
+.award b { font: 700 1.2rem "Palatino Linotype", Georgia, serif; }
+.award small { font-size: .58rem; letter-spacing: .12em; }
+.award-1 { color: #79571c; border-color: #d1b36a; background: linear-gradient(135deg, #fff8dc, #f2dfa5); }
+.award-2 { color: #4b5c6d; border-color: #b9c5cf; background: linear-gradient(135deg, #fafcfd, #e0e7ed); }
+.award-3 { color: #81502f; border-color: #d2ad90; background: linear-gradient(135deg, #fff5ed, #efd5c1); }
+.pending { color: #8492a0; font-size: .78rem; font-weight: 700; }
+.empty-row { padding: 40px; color: var(--muted); text-align: center; }
+.results__note { margin: 13px 3px 0; color: #718292; font-size: .78rem; }
+footer { display: grid; gap: 5px; justify-items: center; padding: 27px 12px 8px; color: #53687a; text-align: center; font-size: .73rem; line-height: 1.65; }
+footer strong { color: #8d6e38; font-size: .76rem; letter-spacing: .15em; }
+footer small { color: #83909b; font-size: .68rem; letter-spacing: .05em; }
+@media(max-width: 900px) { .public-summary { grid-template-columns: repeat(3, 1fr); } }
+@media(max-width: 680px) {
+  main { padding: 13px 11px 18px; }
+  .institution { grid-template-columns: 62px minmax(0,1fr) 62px; gap: 9px; padding: 17px 12px; }
+  .institution img { width: 58px; height: 58px; }
+  .institution__ministry { font-size: .54rem; letter-spacing: .04em; }
+  .institution__text h1 { font-size: .78rem; line-height: 1.35; }
+  .institution__faculty { font-size: .62rem; letter-spacing: .09em; }
+  .hero { margin-top: 12px; border-radius: 16px; padding: 31px 12px 28px; }
+  .hero__year { font-size: .61rem; }
+  .hero p { font-size: .77rem; letter-spacing: .08em; }
+  .hero h2 { font-size: 1.55rem; }
+  .hero h3 { font-size: .9rem; }
+  .hero__results-title { font-size: .68rem; letter-spacing: .13em; }
+  .public-summary { grid-template-columns: repeat(2, minmax(0,1fr)); gap: 8px; }
+  .public-summary__item { min-height: 92px; }
+  .public-summary__item:first-child { grid-column: 1/-1; }
+  .results { padding: 10px; border-radius: 15px; }
+  .results__heading h2 { font-size: 1.15rem; }
+  th, td { padding: 12px 10px; }
+  table { min-width: 760px; }
+}
+@media print {
+  @page { size: A4 portrait; margin: 13mm 11mm; }
+  body { background: #fff; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  main { max-width: none; padding: 0; }
+  .institution { border-radius: 0; box-shadow: none; padding: 10px 15px; }
+  .institution img { width: 75px; height: 75px; }
+  .hero { border-radius: 0; box-shadow: none; margin-top: 12px; padding: 22px 14px; }
+  .public-summary { gap: 6px; margin: 10px 0; }
+  .public-summary__item { min-height: 72px; box-shadow: none; padding: 7px 5px; }
+  .public-summary__item strong { font-size: 1.4rem; }
+  .results { border-radius: 0; box-shadow: none; padding: 9px; margin-top: 10px; }
+  .table-wrap { overflow: visible; }
+  table { font-size: 9pt; }
+  th, td { padding: 7px 6px; }
+  tbody th { min-width: 0; }
+  tr { break-inside: avoid; }
+  .award { min-height: 27px; padding: 3px 6px; }
+  footer { padding-top: 16px; }
+}
+
+/* Refined academic presentation for the exported official results sheet. */
+:root {
+  --font-body: "Segoe UI", "Aptos", "Tahoma", Arial, sans-serif;
+  --font-display: Georgia, "Palatino Linotype", "Book Antiqua", "Times New Roman", serif;
+  font-family: var(--font-body);
+  font-synthesis: none;
+}
+body { font-family: var(--font-body); line-height: 1.55; }
+.institution__ministry { font-size: .68rem; letter-spacing: .07em; }
+.institution__text h1 { font-family: var(--font-display); letter-spacing: .005em; }
+.institution__faculty { letter-spacing: .14em; }
+.hero { isolation: isolate; }
+.hero::before { width: 390px; height: 390px; border-style: double; opacity: .8; }
+.hero::after { width: 220px; height: 220px; border-style: dashed; }
+.hero h2 { font-family: var(--font-display); letter-spacing: .015em; }
+.hero h3 { font-size: .95rem; font-weight: 650; letter-spacing: .055em; }
+.hero__results-title { letter-spacing: .17em; }
+.hero__official-title { max-width: 62rem; margin: 10px auto 0 !important; color: #cbd6df !important; font: italic .76rem/1.55 var(--font-display) !important; letter-spacing: .01em !important; font-weight: 400 !important; }
+.public-summary__item { position: relative; overflow: hidden; }
+.public-summary__item::before { content: ""; position: absolute; inset: 0 0 auto; height: 3px; background: #b7c5cf; }
+.public-summary__item--gold::before { background: linear-gradient(90deg, #b98c3b, #e4ce98); }
+.public-summary__item--silver::before { background: linear-gradient(90deg, #8798a8, #d9e0e6); }
+.public-summary__item--bronze::before { background: linear-gradient(90deg, #a66d46, #dfb99b); }
+.public-summary__item--scored::before { background: linear-gradient(90deg, #3d8065, #9fc9b2); }
+.results { border-radius: 16px; }
+.results__heading { border-bottom: 1px solid #e7ecef; margin-bottom: 12px; }
+.results__heading h2 { font-family: var(--font-display); }
+.results__heading span:first-child { font-weight: 900; }
+table { font-family: var(--font-body); }
+thead th { letter-spacing: .06em; }
+tbody th { font-family: var(--font-display); }
+footer span { max-width: 70rem; }
+footer small { font-family: var(--font-display); letter-spacing: .025em; line-height: 1.5; }
+@media(max-width:680px) {
+  .hero__official-title { font-size: .62rem !important; }
+  .hero h3 { font-size: .76rem; letter-spacing: .015em; }
+  .institution__text h1 { font-size: .73rem; }
+}
+@media print {
+  .institution, .hero, .results { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  .hero__official-title { color: #d8e1e7 !important; }
+}
+
+/* Navigation added for the public two-page results portal. */
+.results-nav {
+  display:flex; align-items:center; justify-content:space-between; gap:16px;
+  margin:0 0 18px; padding:12px 15px;
+  border:1px solid #dce4e9; border-radius:12px; background:#fff;
+}
+.results-nav a {
+  display:inline-flex; align-items:center; gap:9px; color:#173b55;
+  font-weight:800; font-size:.83rem; text-decoration:none;
+}
+.results-nav a:hover { color:#98783f; text-decoration:underline; }
+.results-nav span { color:#718292; font-size:.72rem; text-align:right; }
+@media(max-width:680px) { .results-nav { align-items:flex-start; flex-direction:column; } .results-nav span { text-align:left; } }
+</style>
+</head>
+<body>
+<main><nav aria-label="Паймоиши сомона" class="results-nav"><a href="index.html">← Ба саҳифаи асосӣ</a><span>eduriskai.tj · Натиҷаҳои ҷамъбастии олимпиада</span></nav>
+<header class="institution">
+<img alt="Нишони расмии донишгоҳ" height="112" src="assets/university-logo.webp" width="112"/>
+<div class="institution__text">
+<p class="institution__ministry">ВАЗОРАТИ МАОРИФ ВА ИЛМИ ҶУМҲУРИИ ТОҶИКИСТОН</p>
+<h1>МДТ «ДОНИШГОҲИ ДАВЛАТИИ БОХТАР БА НОМИ НОСИРИ ХУСРАВ»</h1>
+<p class="institution__faculty">ФАКУЛТЕТИ МАТЕМАТИКА</p>
+</div>
+<img alt="Нишони Факултети математика" class="institution__secondary" height="112" src="assets/faculty-logo.webp" width="112"/>
+</header>
+<section class="hero">
+<div class="hero__year">СОЛИ ТАҲСИЛИ 2026–2027</div>
+<p>ОЛИМПИАДАИ УМУМИДОНИШГОҲӢ</p>
+<h2>АЗ ФАННИ МАТЕМАТИКАИ ОЛӢ</h2>
+<h3>ДАР БАЙНИ ДОНИШҶӮЁНИ ДОНИШГОҲ</h3>
+<span class="gold-rule"></span>
+<div class="hero__results-title">НАТИҶАҲОИ ҶАМЪБАСТИИ ОЛИМПИАДА</div>
+<p class="hero__official-title">Олимпиадаи умумидонишгоҳӣ аз фанни математикаи олӣ дар байни донишҷӯёни донишгоҳ дар соли таҳсили 2026–2027</p>
+</section>
+<section aria-label="Ҷамъбасти натиҷаҳо" class="public-summary">
+<div class="public-summary__item public-summary__item--total"><span>ҲАМАИ ИШТИРОКЧИЁН</span><strong>88</strong><small>нафар</small></div>
+<div class="public-summary__item public-summary__item--gold"><span>ҶОЙИ ЯКУМ</span><strong>1</strong><small>нафар</small></div>
+<div class="public-summary__item public-summary__item--silver"><span>ҶОЙИ ДУЮМ</span><strong>2</strong><small>нафар</small></div>
+<div class="public-summary__item public-summary__item--bronze"><span>ҶОЙИ СЕЮМ</span><strong>3</strong><small>нафар</small></div>
+<div class="public-summary__item public-summary__item--scored"><span>СОҲИБИ ХОЛ</span><strong>88</strong><small>нафар</small></div>
+</section>
+<section aria-label="Ҷадвали расмии натиҷаҳо" class="results">
+<div class="results__heading">
+<div><span>ФЕҲРИСТИ ҶАМЪБАСТӢ</span><h2>Натиҷаҳои иштирокчиён</h2><p>Тартиб аз рӯи ҷой ва хол</p></div>
+<span class="results__seal">ДДБ<br/>ФМ</span>
+</div>
+<div aria-label="Барои дидани тамоми сутунҳо ҷадвалро ба паҳлу ҳаракат диҳед" class="table-wrap" tabindex="0">
+<table>
+<thead><tr><th scope="col">№</th><th scope="col">НАСАБ, НОМ ВА НОМИ ПАДАР</th><th scope="col">ФАКУЛТЕТ</th><th scope="col">КУРС</th><th scope="col">ХОЛ</th><th scope="col">ҶОЙ</th></tr></thead>
+<tbody>
+<tr class="row-first"><td>1</td><th scope="row">Бобохонова Маҳваш Рамазоновна</th><td>Факултети математика</td><td>4</td><td class="score">80,00</td><td><span class="award award-1"><b>I</b><small>ҶОЙ</small></span></td></tr>
+<tr class="row-second"><td>2</td><th scope="row">Назирова Мукаррама Абдусатторовна</th><td>Факултети математика</td><td>4</td><td class="score">64,00</td><td><span class="award award-2"><b>II</b><small>ҶОЙ</small></span></td></tr>
+<tr class="row-second"><td>3</td><th scope="row">Хакимов Маҳмади Саидмуминович</th><td>Факултети математика</td><td>3</td><td class="score">54,00</td><td><span class="award award-2"><b>II</b><small>ҶОЙ</small></span></td></tr>
+<tr class="row-third"><td>4</td><th scope="row">Пардаев Парвиз Шокирҷонович</th><td>Факултети математика</td><td>1</td><td class="score">45,00</td><td><span class="award award-3"><b>III</b><small>ҶОЙ</small></span></td></tr>
+<tr class="row-third"><td>5</td><th scope="row">Нурова Баҳринисо Баҳромовна</th><td>Факултети математика</td><td>1</td><td class="score">40,00</td><td><span class="award award-3"><b>III</b><small>ҶОЙ</small></span></td></tr>
+<tr class="row-third"><td>6</td><th scope="row">Рисқуллоев Фурқон Аламҷонович</th><td>Факултети математика</td><td>3</td><td class="score">38,00</td><td><span class="award award-3"><b>III</b><small>ҶОЙ</small></span></td></tr>
+<tr class=""><td>7</td><th scope="row">Абдуалимов Асадбек Иброхимович</th><td>Факултети математика</td><td>1</td><td class="score">35,00</td><td><span class="pending">БЕ ҶОЙ</span></td></tr>
+<tr class=""><td>8</td><th scope="row">Полвонов Муҳаммадсодиқ Саидакбарович</th><td>Факултети математика</td><td>1</td><td class="score">31,00</td><td><span class="pending">БЕ ҶОЙ</span></td></tr>
+<tr class=""><td>9</td><th scope="row">Одинаев Зикриолоҳ Раҷабович</th><td>Факултети математика</td><td>1</td><td class="score">30,00</td><td><span class="pending">БЕ ҶОЙ</span></td></tr>
+<tr class=""><td>10</td><th scope="row">Саидов Муҳамадсаид Маҳмадназарович</th><td>Факултети математика</td><td>1</td><td class="score">30,00</td><td><span class="pending">БЕ ҶОЙ</span></td></tr>
+<tr class=""><td>11</td><th scope="row">Хаитова Умеда Ҳайдаровна</th><td>Факултети математика</td><td>1</td><td class="score">27,00</td><td><span class="pending">БЕ ҶОЙ</span></td></tr>
+<tr class=""><td>12</td><th scope="row">Чориева Гулрухсор Толибовна</th><td>Факултети математика</td><td>1</td><td class="score">25,00</td><td><span class="pending">БЕ ҶОЙ</span></td></tr>
+<tr class=""><td>13</td><th scope="row">Муродов Маҳмадлоиқ Ҳалимжонович</th><td>Факултети математика</td><td>1</td><td class="score">25,00</td><td><span class="pending">БЕ ҶОЙ</span></td></tr>
+<tr class=""><td>14</td><th scope="row">Раҷабова Паймона Асадҷоновна</th><td>Факултети математика</td><td>1</td><td class="score">22,00</td><td><span class="pending">БЕ ҶОЙ</span></td></tr>
+<tr class=""><td>15</td><th scope="row">Қурбонов Саидмуҳамад Бобокалонович</th><td>Факултети математика</td><td>1</td><td class="score">21,00</td><td><span class="pending">БЕ ҶОЙ</span></td></tr>
+<tr class=""><td>16</td><th scope="row">Назарова Шукрона Хайруллоевна</th><td>Факултети математика</td><td>1</td><td class="score">20,00</td><td><span class="pending">БЕ ҶОЙ</span></td></tr>
+<tr class=""><td>17</td><th scope="row">Хушватов Исмоилҷон Асомудинович</th><td>Факултети математика</td><td>1</td><td class="score">20,00</td><td><span class="pending">БЕ ҶОЙ</span></td></tr>
+<tr class=""><td>18</td><th scope="row">Бегов Азамҷон Нозимҷонович</th><td>Факултети математика</td><td>3</td><td class="score">20,00</td><td><span class="pending">БЕ ҶОЙ</span></td></tr>
+<tr class=""><td>19</td><th scope="row">Назарзода Ҷаҳонгир Исмоил</th><td>Факултети математика</td><td>1</td><td class="score">20,00</td><td><span class="pending">БЕ ҶОЙ</span></td></tr>
+<tr class=""><td>20</td><th scope="row">Зокирова Сумайя Раҳмоналиевна</th><td>Факултети математика</td><td>1</td><td class="score">20,00</td><td><span class="pending">БЕ ҶОЙ</span></td></tr>
+<tr class=""><td>21</td><th scope="row">Сатторзода Нуҳулло Раҷабали</th><td>Факултети математика</td><td>1</td><td class="score">20,00</td><td><span class="pending">БЕ ҶОЙ</span></td></tr>
+<tr class=""><td>22</td><th scope="row">Умаров Умарали Рамазоналиевич</th><td>Факултети математика</td><td>1</td><td class="score">20,00</td><td><span class="pending">БЕ ҶОЙ</span></td></tr>
+<tr class=""><td>23</td><th scope="row">Саидов Фирдавс Қурбоналиевич</th><td>Педагогика ва варзиш</td><td>2</td><td class="score">19,00</td><td><span class="pending">БЕ ҶОЙ</span></td></tr>
+<tr class=""><td>24</td><th scope="row">Алихонова Гулизор Нурмуҳаммадовна</th><td>Факултети математика</td><td>3</td><td class="score">18,00</td><td><span class="pending">БЕ ҶОЙ</span></td></tr>
+<tr class=""><td>25</td><th scope="row">Қурбонқулова Манзура</th><td>Физика</td><td>1</td><td class="score">18,00</td><td><span class="pending">БЕ ҶОЙ</span></td></tr>
+<tr class=""><td>26</td><th scope="row">Исломзода Шукрулло Нозимҷон</th><td>Факултети математика</td><td>1</td><td class="score">15,00</td><td><span class="pending">БЕ ҶОЙ</span></td></tr>
+<tr class=""><td>27</td><th scope="row">Чориева Райҳона Бахтиёровна</th><td>Факултети математика</td><td>1</td><td class="score">15,00</td><td><span class="pending">БЕ ҶОЙ</span></td></tr>
+<tr class=""><td>28</td><th scope="row">Иноятзода Иброҳим Азамжон</th><td>Химия</td><td>1</td><td class="score">15,00</td><td><span class="pending">БЕ ҶОЙ</span></td></tr>
+<tr class=""><td>29</td><th scope="row">Ҷумазода Анас Абдухалил</th><td>Химия</td><td>1</td><td class="score">12,00</td><td><span class="pending">БЕ ҶОЙ</span></td></tr>
+<tr class=""><td>30</td><th scope="row">Тоҷидинов Муҳаммадрофеъ Тавакалхонович</th><td>Факултети математика</td><td>1</td><td class="score">10,00</td><td><span class="pending">БЕ ҶОЙ</span></td></tr>
+<tr class=""><td>31</td><th scope="row">Мирзоалимов Абубакр Наимҷонович</th><td>Факултети математика</td><td>1</td><td class="score">10,00</td><td><span class="pending">БЕ ҶОЙ</span></td></tr>
+<tr class=""><td>32</td><th scope="row">Турғунбоева Сумая Азизҷоновна</th><td>Факултети математика</td><td>1</td><td class="score">10,00</td><td><span class="pending">БЕ ҶОЙ</span></td></tr>
+<tr class=""><td>33</td><th scope="row">Шомаҳмадова Дурахшон Хуршедовна</th><td>Педагогика ва варзиш</td><td>2</td><td class="score">10,00</td><td><span class="pending">БЕ ҶОЙ</span></td></tr>
+<tr class=""><td>34</td><th scope="row">Ҳотамзода Шаҳром Сангимаҳмад</th><td>Педагогика ва варзиш</td><td>2</td><td class="score">10,00</td><td><span class="pending">БЕ ҶОЙ</span></td></tr>
+<tr class=""><td>35</td><th scope="row">Маҷаев Маҳмуд Изатуллоевич</th><td>Техники ва технологӣ</td><td>1</td><td class="score">10,00</td><td><span class="pending">БЕ ҶОЙ</span></td></tr>
+<tr class=""><td>36</td><th scope="row">Ғаниев Беҳрузҷон БАҳодурович</th><td>Техники ва технологӣ</td><td>1</td><td class="score">10,00</td><td><span class="pending">БЕ ҶОЙ</span></td></tr>
+<tr class=""><td>37</td><th scope="row">Холмуродова Зиёда</th><td>Физика</td><td>1</td><td class="score">10,00</td><td><span class="pending">БЕ ҶОЙ</span></td></tr>
+<tr class=""><td>38</td><th scope="row">Қирғизбоев Санҷар</th><td>Физика</td><td>1</td><td class="score">10,00</td><td><span class="pending">БЕ ҶОЙ</span></td></tr>
+<tr class=""><td>39</td><th scope="row">Шоймонова Лайло</th><td>Физика</td><td>1</td><td class="score">10,00</td><td><span class="pending">БЕ ҶОЙ</span></td></tr>
+<tr class=""><td>40</td><th scope="row">Қараев Д</th><td>Физика</td><td>1</td><td class="score">10,00</td><td><span class="pending">БЕ ҶОЙ</span></td></tr>
+<tr class=""><td>41</td><th scope="row">Шомудинов Умедҷон</th><td>Факултети математика</td><td>1</td><td class="score">8,00</td><td><span class="pending">БЕ ҶОЙ</span></td></tr>
+<tr class=""><td>42</td><th scope="row">Парвинзода Фахриддин Парвин</th><td>Техники ва технологӣ</td><td>1</td><td class="score">8,00</td><td><span class="pending">БЕ ҶОЙ</span></td></tr>
+<tr class=""><td>43</td><th scope="row">Оев Шамсиддин Баҳридинович</th><td>Факултети математика</td><td>1</td><td class="score">5,00</td><td><span class="pending">БЕ ҶОЙ</span></td></tr>
+<tr class=""><td>44</td><th scope="row">Раҳмонқулов Ширгелди Хушвахтович</th><td>Факултети математика</td><td>3</td><td class="score">5,00</td><td><span class="pending">БЕ ҶОЙ</span></td></tr>
+<tr class=""><td>45</td><th scope="row">Ризоев Муҳаммад Акрамҷонович</th><td>Педагогика ва варзиш</td><td>1</td><td class="score">5,00</td><td><span class="pending">БЕ ҶОЙ</span></td></tr>
+<tr class=""><td>46</td><th scope="row">Саидзода Насимҷони Хуршед</th><td>Факултети математика</td><td>3</td><td class="score">5,00</td><td><span class="pending">БЕ ҶОЙ</span></td></tr>
+<tr class=""><td>47</td><th scope="row">Шарипов Нуриддин Холмахмадович</th><td>Факултети математика</td><td>1</td><td class="score">5,00</td><td><span class="pending">БЕ ҶОЙ</span></td></tr>
+<tr class=""><td>48</td><th scope="row">Бойқобилова Уғилой</th><td>Физика</td><td>1</td><td class="score">5,00</td><td><span class="pending">БЕ ҶОЙ</span></td></tr>
+<tr class=""><td>49</td><th scope="row">Набизода Сангалӣ</th><td>Факултети математика</td><td>1</td><td class="score">4,00</td><td><span class="pending">БЕ ҶОЙ</span></td></tr>
+<tr class=""><td>50</td><th scope="row">Ҳайдарзода Меҳробҷони Абдулфайз</th><td>Факултети математика</td><td>3</td><td class="score">4,00</td><td><span class="pending">БЕ ҶОЙ</span></td></tr>
+<tr class=""><td>51</td><th scope="row">Халилов Ойбек Махмасоатович</th><td>Факултети математика</td><td>3</td><td class="score">4,00</td><td><span class="pending">БЕ ҶОЙ</span></td></tr>
+<tr class=""><td>52</td><th scope="row">Мирзоева Сафия Маҳмадиевна</th><td>Педагогика ва варзиш</td><td>1</td><td class="score">4,00</td><td><span class="pending">БЕ ҶОЙ</span></td></tr>
+<tr class=""><td>53</td><th scope="row">Абдураҳмонов Расулло Икромиддинович</th><td>Технологияҳои рақами ва ҳифзи иттилоот</td><td>1</td><td class="score">4,00</td><td><span class="pending">БЕ ҶОЙ</span></td></tr>
+<tr class=""><td>54</td><th scope="row">Муродова Судоба Шерафгановна</th><td>Факултети математика</td><td>3</td><td class="score">3,00</td><td><span class="pending">БЕ ҶОЙ</span></td></tr>
+<tr class=""><td>55</td><th scope="row">Абдураҳмонова Шукрона Наҷмиддиновна</th><td>Педагогика ва варзиш</td><td>2</td><td class="score">3,00</td><td><span class="pending">БЕ ҶОЙ</span></td></tr>
+<tr class=""><td>56</td><th scope="row">Аминова Зулқадамоҳ Маҳмарасуловна</th><td>Педагогика ва варзиш</td><td>1</td><td class="score">3,00</td><td><span class="pending">БЕ ҶОЙ</span></td></tr>
+<tr class=""><td>57</td><th scope="row">Бектошев Шералӣ</th><td>Факултети математика</td><td>3</td><td class="score">3,00</td><td><span class="pending">БЕ ҶОЙ</span></td></tr>
+<tr class=""><td>58</td><th scope="row">Одинаев Наврӯз</th><td>Физика</td><td>1</td><td class="score">3,00</td><td><span class="pending">БЕ ҶОЙ</span></td></tr>
+<tr class=""><td>59</td><th scope="row">Яхшиев Асадбек</th><td>Физика</td><td>1</td><td class="score">3,00</td><td><span class="pending">БЕ ҶОЙ</span></td></tr>
+<tr class=""><td>60</td><th scope="row">Авғонов Муҳамадрасул Маҳмадраҳимович</th><td>Факултети математика</td><td>1</td><td class="score">2,00</td><td><span class="pending">БЕ ҶОЙ</span></td></tr>
+<tr class=""><td>61</td><th scope="row">Имомова Идимоҳ</th><td>Факултети математика</td><td>1</td><td class="score">2,00</td><td><span class="pending">БЕ ҶОЙ</span></td></tr>
+<tr class=""><td>62</td><th scope="row">Бегмуродов Асрор Миралиевич</th><td>Факултети математика</td><td>1</td><td class="score">2,00</td><td><span class="pending">БЕ ҶОЙ</span></td></tr>
+<tr class=""><td>63</td><th scope="row">Пардалиева Мухлиса Ахмедҷоновна</th><td>Факултети математика</td><td>1</td><td class="score">2,00</td><td><span class="pending">БЕ ҶОЙ</span></td></tr>
+<tr class=""><td>64</td><th scope="row">Абдусаломзода Муҳаммад Абдусалом</th><td>Факултети математика</td><td>1</td><td class="score">2,00</td><td><span class="pending">БЕ ҶОЙ</span></td></tr>
+<tr class=""><td>65</td><th scope="row">Турсунов Шерзод Махкамҷонович</th><td>Педагогика ва варзиш</td><td>2</td><td class="score">2,00</td><td><span class="pending">БЕ ҶОЙ</span></td></tr>
+<tr class=""><td>66</td><th scope="row">Ботирова Зуҳро Зафаровна</th><td>Педагогика ва варзиш</td><td>2</td><td class="score">2,00</td><td><span class="pending">БЕ ҶОЙ</span></td></tr>
+<tr class=""><td>67</td><th scope="row">Маҳмасаидзода Тоҷинисо Савзаали</th><td>Педагогика ва варзиш</td><td>1</td><td class="score">2,00</td><td><span class="pending">БЕ ҶОЙ</span></td></tr>
+<tr class=""><td>68</td><th scope="row">Нуридинов Нозимҷон Юсуфҷонович</th><td>Химия</td><td>1</td><td class="score">2,00</td><td><span class="pending">БЕ ҶОЙ</span></td></tr>
+<tr class=""><td>69</td><th scope="row">Дустзода Алиҷони Раҳматулло</th><td>Факултети математика</td><td>1</td><td class="score">2,00</td><td><span class="pending">БЕ ҶОЙ</span></td></tr>
+<tr class=""><td>70</td><th scope="row">Нуруллозода Ризвон Азизулло</th><td>Техники ва технологӣ</td><td>1</td><td class="score">2,00</td><td><span class="pending">БЕ ҶОЙ</span></td></tr>
+<tr class=""><td>71</td><th scope="row">Нажмудинов Муҳаммадҷон Диловарович</th><td>Техники ва технологӣ</td><td>1</td><td class="score">2,00</td><td><span class="pending">БЕ ҶОЙ</span></td></tr>
+<tr class=""><td>72</td><th scope="row">Шамсуллоев Раҷабали</th><td>Физика</td><td>3</td><td class="score">2,00</td><td><span class="pending">БЕ ҶОЙ</span></td></tr>
+<tr class=""><td>73</td><th scope="row">Абдулваҳҳобзода Абдусуҳайли Илҳомҷон</th><td>Факултети математика</td><td>1</td><td class="score">0,00</td><td><span class="pending">БЕ ҶОЙ</span></td></tr>
+<tr class=""><td>74</td><th scope="row">Сатторова Машҳура Бахромовна</th><td>Факултети математика</td><td>1</td><td class="score">0,00</td><td><span class="pending">БЕ ҶОЙ</span></td></tr>
+<tr class=""><td>75</td><th scope="row">Бобохонов Фахридин Саидович</th><td>Факултети математика</td><td>1</td><td class="score">0,00</td><td><span class="pending">БЕ ҶОЙ</span></td></tr>
+<tr class=""><td>76</td><th scope="row">Одинаева Фотима Маҳмадисоқовна</th><td>Факултети математика</td><td>1</td><td class="score">0,00</td><td><span class="pending">БЕ ҶОЙ</span></td></tr>
+<tr class=""><td>77</td><th scope="row">Каримов Муҳаммад Ҳасанович</th><td>Факултети математика</td><td>1</td><td class="score">0,00</td><td><span class="pending">БЕ ҶОЙ</span></td></tr>
+<tr class=""><td>78</td><th scope="row">Раҳмоналиев Исломҷон Исҳоқович</th><td>Факултети математика</td><td>1</td><td class="score">0,00</td><td><span class="pending">БЕ ҶОЙ</span></td></tr>
+<tr class=""><td>79</td><th scope="row">Бекназаров Анушервон Бобоҷонович</th><td>Факултети математика</td><td>1</td><td class="score">0,00</td><td><span class="pending">БЕ ҶОЙ</span></td></tr>
+<tr class=""><td>80</td><th scope="row">Суфов Мамадраҳим Мамадризоевич</th><td>Факултети математика</td><td>1</td><td class="score">0,00</td><td><span class="pending">БЕ ҶОЙ</span></td></tr>
+<tr class=""><td>81</td><th scope="row">Бердиярова Бибиойша  Рашидовна</th><td>Факултети математика</td><td>1</td><td class="score">0,00</td><td><span class="pending">БЕ ҶОЙ</span></td></tr>
+<tr class=""><td>82</td><th scope="row">Норов Шаҳром Дустмуродович</th><td>Факултети математика</td><td>3</td><td class="score">0,00</td><td><span class="pending">БЕ ҶОЙ</span></td></tr>
+<tr class=""><td>83</td><th scope="row">Мараимзода Исроил Суҳроб</th><td>Факултети математика</td><td>3</td><td class="score">0,00</td><td><span class="pending">БЕ ҶОЙ</span></td></tr>
+<tr class=""><td>84</td><th scope="row">Зиёев Иззатулло Абдуалимович</th><td>Факултети математика</td><td>3</td><td class="score">0,00</td><td><span class="pending">БЕ ҶОЙ</span></td></tr>
+<tr class=""><td>85</td><th scope="row">Тоҷиев Ҳасанҷон Мудинҷонович</th><td>Факултети математика</td><td>2</td><td class="score">0,00</td><td><span class="pending">БЕ ҶОЙ</span></td></tr>
+<tr class=""><td>86</td><th scope="row">Неъматзода Ш</th><td>Физика</td><td>1</td><td class="score">0,00</td><td><span class="pending">БЕ ҶОЙ</span></td></tr>
+<tr class=""><td>87</td><th scope="row">Ахматжонов М</th><td>Физика</td><td>1</td><td class="score">0,00</td><td><span class="pending">БЕ ҶОЙ</span></td></tr>
+<tr class=""><td>88</td><th scope="row">Хоҷаев Шоҳрух</th><td>Физика</td><td>1</td><td class="score">0,00</td><td><span class="pending">БЕ ҶОЙ</span></td></tr>
+</tbody>
+</table>
+</div>
+<p class="results__note">Натиҷаҳо мутобиқи маълумоти дар низоми электронии олимпиада сабтшуда пешниҳод мегарданд.</p>
+</section>
+<footer><strong>ФАКУЛТЕТИ МАТЕМАТИКА</strong><span>МДТ «ДОНИШГОҲИ ДАВЛАТИИ БОХТАР БА НОМИ НОСИРИ ХУСРАВ»</span><small>ОЛИМПИАДАИ УМУМИДОНИШГОҲӢ АЗ ФАННИ МАТЕМАТИКАИ ОЛӢ ДАР БАЙНИ ДОНИШҶӮЁНИ ДОНИШГОҲ ДАР СОЛИ ТАҲСИЛИ 2026–2027</small></footer>
+</main>
+</body>
+</html>

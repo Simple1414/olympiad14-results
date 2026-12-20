@@ -1,1 +1,205 @@
+<!doctype html>
+<html lang="tg">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Портали расмии натиҷаҳои олимпиадаи умумидонишгоҳӣ аз фанни математикаи олӣ, соли таҳсили 2026–2027.">
+<meta name="theme-color" content="#0b2035">
+<title>Натиҷаҳои олимпиада · ДДБ ба номи Носири Хусрав</title>
+<link rel="preload" as="image" href="assets/university-building.webp">
+<style>
+:root {
+  --navy:#0b2035; --navy2:#143853; --gold:#d6b76f; --gold2:#f0dba9;
+  --ink:#173047; --muted:#66798a; --line:#dce4e9; --white:#fff;
+  --font-display:Georgia,"Palatino Linotype","Book Antiqua",serif;
+  --font-body:"Segoe UI",Aptos,Tahoma,Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{min-height:100%;scroll-behavior:smooth}
+body{margin:0;min-width:320px;min-height:100vh;font-family:var(--font-body);color:#fff;background:#0b2035;overflow-x:hidden}
+body::before{
+  content:"";position:fixed;inset:-2.5%;z-index:-3;
+  background:url("assets/university-building.webp") center 47%/cover no-repeat;
+  transform:scale(1.04);animation:campusMove 38s ease-in-out infinite alternate;
+}
+body::after{
+  content:"";position:fixed;inset:0;z-index:-2;
+  background:
+    linear-gradient(90deg,rgba(5,20,35,.91) 0%,rgba(7,27,47,.78) 48%,rgba(7,25,43,.74) 100%),
+    linear-gradient(180deg,rgba(7,24,42,.18),rgba(5,18,31,.56));
+}
+.ambient{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
+.ambient::before,.ambient::after{content:"";position:absolute;border:1px solid rgba(232,205,145,.18);border-radius:50%;width:460px;height:460px;animation:floatRing 24s ease-in-out infinite alternate}
+.ambient::before{top:-260px;left:-150px}
+.ambient::after{right:-260px;bottom:-300px;width:620px;height:620px;animation-delay:-8s}
+@keyframes campusMove{from{transform:scale(1.04) translate3d(-.5%,0,0)}to{transform:scale(1.13) translate3d(.8%,-.4%,0)}}
+@keyframes floatRing{from{transform:translate3d(0,0,0) rotate(0deg)}to{transform:translate3d(22px,-18px,0) rotate(12deg)}}
+@keyframes riseIn{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+.wrap{width:min(1320px,calc(100% - 56px));margin:0 auto}
+.site-header{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:28px 0 22px;border-bottom:1px solid rgba(255,255,255,.18)}
+.brand{display:flex;align-items:center;gap:15px;min-width:0}
+.brand img{width:66px;height:66px;object-fit:contain;border-radius:50%;padding:3px;background:#fff;box-shadow:0 4px 18px #0003;flex:none}
+.brand-copy{min-width:0}
+.kicker{margin:0 0 5px;color:#e3ca91;font-size:.68rem;letter-spacing:.1em;font-weight:800;text-transform:uppercase}
+.brand-title{margin:0;font:700 clamp(.88rem,1.35vw,1.12rem)/1.45 var(--font-display);color:#fff}
+.brand-sub{margin:4px 0 0;color:#e2e8ed;font-size:.72rem;font-weight:700;letter-spacing:.12em}
+.status{display:inline-flex;align-items:center;gap:9px;padding:10px 15px;border:1px solid rgba(225,204,155,.42);border-radius:999px;background:rgba(7,28,47,.42);color:#f2e4c4;font-size:.68rem;letter-spacing:.08em;font-weight:800;white-space:nowrap}
+.status::before{content:"";width:7px;height:7px;border-radius:50%;background:#9ad2ad;box-shadow:0 0 0 4px rgba(154,210,173,.13)}
+.layout{display:grid;grid-template-columns:minmax(0,1.14fr) minmax(360px,.86fr);gap:clamp(34px,6vw,86px);align-items:center;padding:clamp(40px,7vh,76px) 0 62px}
+.intro{animation:riseIn .8s both}
+.event-label{display:flex;align-items:center;gap:12px;color:#e8d39f;font-size:.72rem;letter-spacing:.17em;font-weight:850}
+.event-label::before{content:"";width:32px;height:1px;background:var(--gold)}
+.event-box{margin:22px 0 24px;padding:0 0 0 17px;border-left:2px solid var(--gold);color:#f7f3ea}
+.event-box span{display:block;margin-bottom:6px;color:#e3d0a4;font-size:.65rem;font-weight:850;letter-spacing:.18em}
+.event-box strong{display:block;color:#fff;font:700 clamp(1rem,1.65vw,1.35rem)/1.45 var(--font-display);letter-spacing:.035em}
+.event-box small{display:block;margin-top:5px;color:#d4dce3;font-size:.75rem;font-weight:700;letter-spacing:.1em}
+h1{max-width:760px;margin:0;color:#fff;font:500 clamp(2.5rem,5.3vw,5rem)/1.06 var(--font-display);letter-spacing:-.035em}
+h1 em{font-style:normal;color:var(--gold2)}
+.lead{max-width:650px;margin:22px 0 0;color:#d4dee7;font-size:clamp(.94rem,1.2vw,1.08rem);line-height:1.85}
+.intro-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));max-width:660px;margin-top:34px;padding-top:21px;border-top:1px solid rgba(255,255,255,.22)}
+.intro-stat{padding:0 18px;border-right:1px solid rgba(255,255,255,.19)}
+.intro-stat:first-child{padding-left:0}
+.intro-stat:last-child{border:0}
+.intro-stat strong{display:block;color:#fff;font:700 2rem/1.1 var(--font-display);font-variant-numeric:tabular-nums}
+.intro-stat span{display:block;margin-top:8px;color:#cbd6df;font-size:.66rem;line-height:1.45;letter-spacing:.09em;font-weight:800}
+.panel{animation:riseIn .9s .12s both;border:1px solid rgba(255,255,255,.65);border-radius:23px;background:rgba(255,255,255,.96);color:var(--ink);box-shadow:0 24px 70px rgba(0,0,0,.3);overflow:hidden;position:relative}
+.panel::before{content:"";position:absolute;top:0;left:0;right:0;height:4px;background:linear-gradient(90deg,#b88d43,#ead7a4,#b88d43)}
+.panel-inner{padding:30px 30px 27px}
+.panel-eyebrow{margin:0;color:#967744;font-size:.65rem;letter-spacing:.17em;font-weight:900}
+.panel-title{margin:7px 0 5px;color:#142f46;font:700 1.8rem/1.2 var(--font-display)}
+.panel-caption{margin:0 0 22px;color:#71808b;font-size:.82rem;line-height:1.6}
+.faculty-list{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.faculty-row{display:grid;gap:7px}
+.faculty-head{display:flex;justify-content:space-between;align-items:start;gap:14px;color:#3a4f60;font-size:.78rem;line-height:1.4}
+.faculty-head span{max-width:85%}
+.faculty-head strong{color:#142f46;font-size:.87rem;font-variant-numeric:tabular-nums}
+.faculty-track{height:6px;border-radius:99px;background:#e9eef1;overflow:hidden}
+.faculty-track span{display:block;width:var(--bar);height:100%;border-radius:inherit;background:linear-gradient(90deg,#183a55,#bd9a55)}
+.panel-foot{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:22px;padding-top:17px;border-top:1px solid #e7ecef;color:#72818b;font-size:.72rem}
+.award-count{color:#81642f;font-weight:850}
+.actions{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-top:30px}
+.primary-btn{display:inline-flex;align-items:center;justify-content:center;gap:13px;min-height:55px;padding:0 25px;border:1px solid #e4ca8d;border-radius:11px;background:linear-gradient(135deg,#f0dba9,#c5a25f);color:#142c40;text-decoration:none;font-weight:900;font-size:.9rem;box-shadow:0 9px 28px rgba(0,0,0,.2);transition:transform .2s ease,box-shadow .2s ease,filter .2s ease}
+.primary-btn:hover{transform:translateY(-2px);box-shadow:0 14px 32px rgba(0,0,0,.27);filter:brightness(1.03)}
+.primary-btn:focus-visible{outline:3px solid white;outline-offset:4px}
+.primary-btn .arrow{font-size:1.15rem}
+.action-note{color:#c6d2dc;font-size:.72rem}
+.site-footer{display:flex;justify-content:space-between;gap:18px;padding:18px 0 24px;border-top:1px solid rgba(255,255,255,.19);color:#d0d9e0;font-size:.67rem;line-height:1.6}
+.site-footer strong{color:#e7d4a5;letter-spacing:.09em}
+@media(max-width:900px){
+ .wrap{width:min(760px,calc(100% - 36px))}
+ .layout{grid-template-columns:1fr;gap:30px;padding:45px 0}
+ .intro-stats{max-width:100%}
+ .panel{max-width:100%}
+}
+@media(max-width:560px){
+ .wrap{width:calc(100% - 28px)}
+ .site-header{align-items:flex-start;padding:18px 0;gap:12px}
+ .brand img{width:50px;height:50px}
+ .kicker{font-size:.55rem}
+ .brand-title{font-size:.78rem}
+ .brand-sub{font-size:.56rem;letter-spacing:.06em}
+ .status{padding:8px 10px;font-size:.55rem;white-space:normal;text-align:center}
+ .layout{padding:38px 0 40px}
+ h1{font-size:clamp(2.5rem,13vw,3.7rem)}
+ .lead{font-size:.9rem;line-height:1.7}
+ .intro-stats{margin-top:26px}
+ .intro-stat{padding:0 10px}
+ .intro-stat strong{font-size:1.65rem}
+ .intro-stat span{font-size:.55rem;letter-spacing:.03em}
+ .panel-inner{padding:25px 19px 22px}
+ .panel-title{font-size:1.55rem}
+ .faculty-head{font-size:.73rem}
+ .actions{align-items:stretch;flex-direction:column}
+ .primary-btn{width:100%}
+ .action-note{text-align:center}
+ .site-footer{flex-direction:column;gap:5px}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}
+}
+</style>
+</head>
+<body>
+<div class="ambient" aria-hidden="true"></div>
+<div class="wrap">
+  <header class="site-header">
+    <div class="brand">
+      <img src="assets/university-logo.webp" alt="Нишони Донишгоҳи давлатии Бохтар">
+      <div class="brand-copy">
+        <p class="kicker">ВАЗОРАТИ МАОРИФ ВА ИЛМИ ҶУМҲУРИИ ТОҶИКИСТОН</p>
+        <p class="brand-title">МДТ «ДОНИШГОҲИ ДАВЛАТИИ БОХТАР БА НОМИ НОСИРИ ХУСРАВ»</p>
+        <p class="brand-sub">ФАКУЛТЕТИ МАТЕМАТИКА</p>
+      </div>
+    </div>
+    <div class="status">НИЗОМИ НАМОИШИ НАТИҶАҲО</div>
+  </header>
 
+  <main class="layout">
+    <section class="intro" aria-labelledby="main-title">
+      <div class="event-label">ОЛИМПИАДАИ УМУМИДОНИШГОҲӢ</div>
+      <div class="event-box">
+        <span>АЗ ФАННИ</span>
+        <strong>МАТЕМАТИКАИ ОЛӢ</strong>
+        <small>ДАР БАЙНИ ДОНИШҶӮЁНИ ДОНИШГОҲ</small>
+        <small>СОЛИ ТАҲСИЛИ 2026–2027</small>
+      </div>
+      <h1 id="main-title">Дақиқӣ дар дониш,<br><em>адолат дар арзёбӣ.</em></h1>
+      <p class="lead">Низоми расмии шиносоӣ бо натиҷаҳои олимпиада. Маълумоти ҷамъбастӣ ва рӯйхати иштирокчиён дар як платформаи ягона пешниҳод мегарданд.</p>
+      <div class="intro-stats" aria-label="Нишондиҳандаҳои умумӣ">
+        <div class="intro-stat"><strong>88</strong><span>ИШТИРОКЧИИ БАҚАЙДГИРИШУДА</span></div>
+        <div class="intro-stat"><strong>6</strong><span>ФАКУЛТЕТИ ИШТИРОККУНАНДА</span></div>
+        <div class="intro-stat"><strong>6</strong><span>ҶОЙҲОИ ИФТИХОРӢ</span></div>
+      </div>
+      <div class="actions">
+        <a class="primary-btn" href="results.html">Натиҷаи озмун <span class="arrow" aria-hidden="true">→</span></a>
+        <span class="action-note">Натиҷаҳои ҷамъбастии расмии олимпиада</span>
+      </div>
+    </section>
+
+    <aside class="panel" aria-labelledby="faculty-title">
+      <div class="panel-inner">
+        <p class="panel-eyebrow">ҲИСОБОТИ ИШТИРОК</p>
+        <h2 class="panel-title" id="faculty-title">Тақсимот аз рӯйи факултетҳо</h2>
+        <p class="panel-caption">Шумораи донишҷӯёни иштироккарда дар ҳар як факултет</p>
+        <ul class="faculty-list">
+          <li class="faculty-row">
+      <div class="faculty-head"><span>Факултети математика</span><strong>57</strong></div>
+      <div class="faculty-track"><span style="--bar:100.00%"></span></div>
+    </li>
+<li class="faculty-row">
+      <div class="faculty-head"><span>Физика</span><strong>12</strong></div>
+      <div class="faculty-track"><span style="--bar:21.05%"></span></div>
+    </li>
+<li class="faculty-row">
+      <div class="faculty-head"><span>Педагогика ва варзиш</span><strong>10</strong></div>
+      <div class="faculty-track"><span style="--bar:17.54%"></span></div>
+    </li>
+<li class="faculty-row">
+      <div class="faculty-head"><span>Техники ва технологӣ</span><strong>5</strong></div>
+      <div class="faculty-track"><span style="--bar:8.77%"></span></div>
+    </li>
+<li class="faculty-row">
+      <div class="faculty-head"><span>Химия</span><strong>3</strong></div>
+      <div class="faculty-track"><span style="--bar:5.26%"></span></div>
+    </li>
+<li class="faculty-row">
+      <div class="faculty-head"><span>Технологияҳои рақами ва ҳифзи иттилоот</span><strong>1</strong></div>
+      <div class="faculty-track"><span style="--bar:1.75%"></span></div>
+    </li>
+        </ul>
+        <div class="panel-foot">
+          <span>Ҳамагӣ: <strong>88 иштирокчӣ</strong></span>
+          <span class="award-count">6 ҷойи ифтихорӣ</span>
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <strong>ФАКУЛТЕТИ МАТЕМАТИКА</strong>
+    <span>МДТ «ДОНИШГОҲИ ДАВЛАТИИ БОХТАР БА НОМИ НОСИРИ ХУСРАВ»</span>
+    <span>2026–2027 · eduriskai.tj</span>
+  </footer>
+</div>
+</body>
+</html>
